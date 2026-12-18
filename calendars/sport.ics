@@ -8,6 +8,25 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
+UID:inter-milan-primavera-20261219@matteogaito.github.io
+DTSTAMP:20261218T204200Z
+DTSTART:20261219T120000Z
+DURATION:PT2H
+SUMMARY:Calcio: Inter – Milan (Primavera)
+DESCRIPTION:Campionato Primavera 1\nDiretta gratuita: Sportitalia (DTT 60)\
+ nDove vedere: https://sportitalialive.it/sihd/\nDurata indicativa: 2 ore.
+URL:https://sportitalialive.it/sihd/
+CATEGORIES:SPORT,CALCIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Calcio: Inter – Milan (Primavera)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:brescia-chieri-a1f-20261219@matteogaito.github.io
 DTSTAMP:20261218T070039Z
 DTSTART:20261219T193000Z
@@ -24,6 +43,25 @@ BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Pallavolo: Brescia – Chieri
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-fiorentina-primavera-20261220@matteogaito.github.io
+DTSTAMP:20261218T204200Z
+DTSTART:20261220T100000Z
+DURATION:PT2H
+SUMMARY:Calcio: Juventus – Fiorentina (Primavera)
+DESCRIPTION:Campionato Primavera 1\nDiretta gratuita: Sportitalia (DTT 60)\
+ nDove vedere: https://sportitalialive.it/sihd/\nDurata indicativa: 2 ore.
+URL:https://sportitalialive.it/sihd/
+CATEGORIES:SPORT,CALCIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Calcio: Juventus – Fiorentina (Primavera)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
