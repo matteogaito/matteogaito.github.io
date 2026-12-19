@@ -28,17 +28,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:brescia-chieri-a1f-20261219@matteogaito.github.io
-DTSTAMP:20261218T070039Z
+DTSTAMP:20261219T070448Z
 DTSTART:20261219T193000Z
 DURATION:PT2H
 SUMMARY:Pallavolo: Brescia – Chieri
 DESCRIPTION:Serie A1 femminile\nDiretta gratuita: Rai Sport\nDove vedere: h
- ttps://www.raiplay.it/dirette/raisport\nDurata indicativa: 2 ore.
-URL:https://www.raiplay.it/dirette/raisport
+ ttps://www.raiplay.it/dirette/raisport/Pallavolo-Serie-A1-Fineco-2026-2027
+ ---15a-giornata-Banca-Valsabbina-Brescia---Reale-Mutua-Chieri-614aee51-e6c
+ 6-4b6d-a791-3c6b59db8853.html\nDurata indicativa: 2 ore.
+URL:https://www.raiplay.it/dirette/raisport/Pallavolo-Serie-A1-Fineco-2026-
+ 2027---15a-giornata-Banca-Valsabbina-Brescia---Reale-Mutua-Chieri-614aee51
+ -e6c6-4b6d-a791-3c6b59db8853.html
 CATEGORIES:SPORT,PALLAVOLO
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
@@ -141,6 +145,26 @@ BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Pallavolo: Modena – Milano
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inter-lazio-supercoppa-20261222@matteogaito.github.io
+DTSTAMP:20261219T070448Z
+DTSTART:20261222T200000Z
+DURATION:PT2H
+SUMMARY:Calcio: Inter – Lazio
+DESCRIPTION:Finale Supercoppa Italiana\nDiretta gratuita: Canale 5 e Medias
+ et Infinity\nDove vedere: https://mediasetinfinity.mediaset.it/\nDurata in
+ dicativa: 2 ore (possibili supplementari e rigori).
+URL:https://mediasetinfinity.mediaset.it/
+CATEGORIES:SPORT,CALCIO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Calcio: Inter – Lazio
 END:VALARM
 END:VEVENT
 END:VCALENDAR
