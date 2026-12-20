@@ -107,18 +107,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:inter-lazio-supercoppa-20261222@matteogaito.github.io
-DTSTAMP:20261219T070448Z
+DTSTAMP:20261220T084300Z
 DTSTART:20261222T200000Z
 DURATION:PT2H
 SUMMARY:Calcio: Inter – Lazio
 DESCRIPTION:Finale Supercoppa Italiana\nDiretta gratuita: Canale 5 e Medias
- et Infinity\nDove vedere: https://mediasetinfinity.mediaset.it/\nDurata in
- dicativa: 2 ore (possibili supplementari e rigori).
-URL:https://mediasetinfinity.mediaset.it/
+ et Infinity\nDove vedere: https://mediasetinfinity.mediaset.it/diretta/can
+ ale5_cC5/\nDurata indicativa: 2 ore (possibili supplementari e rigori).
+URL:https://mediasetinfinity.mediaset.it/diretta/canale5_cC5/
 CATEGORIES:SPORT,CALCIO
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
