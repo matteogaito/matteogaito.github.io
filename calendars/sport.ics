@@ -8,48 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:inter-milan-primavera-20261219@matteogaito.github.io
-DTSTAMP:20261218T204200Z
-DTSTART:20261219T120000Z
-DURATION:PT2H
-SUMMARY:Calcio: Inter – Milan (Primavera)
-DESCRIPTION:Campionato Primavera 1\nDiretta gratuita: Sportitalia (DTT 60)\
- nDove vedere: https://sportitalialive.it/sihd/\nDurata indicativa: 2 ore.
-URL:https://sportitalialive.it/sihd/
-CATEGORIES:SPORT,CALCIO
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Calcio: Inter – Milan (Primavera)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:brescia-chieri-a1f-20261219@matteogaito.github.io
-DTSTAMP:20261219T070448Z
-DTSTART:20261219T193000Z
-DURATION:PT2H
-SUMMARY:Pallavolo: Brescia – Chieri
-DESCRIPTION:Serie A1 femminile\nDiretta gratuita: Rai Sport\nDove vedere: h
- ttps://www.raiplay.it/dirette/raisport/Pallavolo-Serie-A1-Fineco-2026-2027
- ---15a-giornata-Banca-Valsabbina-Brescia---Reale-Mutua-Chieri-614aee51-e6c
- 6-4b6d-a791-3c6b59db8853.html\nDurata indicativa: 2 ore.
-URL:https://www.raiplay.it/dirette/raisport/Pallavolo-Serie-A1-Fineco-2026-
- 2027---15a-giornata-Banca-Valsabbina-Brescia---Reale-Mutua-Chieri-614aee51
- -e6c6-4b6d-a791-3c6b59db8853.html
-CATEGORIES:SPORT,PALLAVOLO
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:1
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Pallavolo: Brescia – Chieri
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:juventus-fiorentina-primavera-20261220@matteogaito.github.io
 DTSTAMP:20261218T204200Z
 DTSTART:20261220T100000Z
