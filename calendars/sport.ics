@@ -8,23 +8,81 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:inter-lazio-supercoppa-20261222@matteogaito.github.io
-DTSTAMP:20261220T084300Z
-DTSTART:20261222T200000Z
+UID:chieri-novara-coppa-20261223@matteogaito.github.io
+DTSTAMP:20261223T065634Z
+DTSTART:20261223T190000Z
 DURATION:PT2H
-SUMMARY:Calcio: Inter – Lazio
-DESCRIPTION:Finale Supercoppa Italiana\nDiretta gratuita: Canale 5 e Medias
- et Infinity\nDove vedere: https://mediasetinfinity.mediaset.it/diretta/can
- ale5_cC5/\nDurata indicativa: 2 ore (possibili supplementari e rigori).
-URL:https://mediasetinfinity.mediaset.it/diretta/canale5_cC5/
-CATEGORIES:SPORT,CALCIO
+SUMMARY:Pallavolo: Chieri – Novara
+DESCRIPTION:Coppa Italia femminile - quarti\nDiretta gratuita: YouTube Lega
+  Volley Femminile\nDove vedere: https://www.youtube.com/@legavolleyfemmini
+ le\nDurata indicativa: 2 ore.
+URL:https://www.youtube.com/@legavolleyfemminile
+CATEGORIES:SPORT,PALLAVOLO
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:0
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
-DESCRIPTION:Calcio: Inter – Lazio
+DESCRIPTION:Pallavolo: Chieri – Novara
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:macerata-san-giovanni-a1f-20261226@matteogaito.github.io
+DTSTAMP:20261223T065634Z
+DTSTART:20261226T150000Z
+DURATION:PT2H
+SUMMARY:Pallavolo: Macerata – San Giovanni in Marignano
+DESCRIPTION:Serie A1 femminile\nDiretta gratuita: Rai Sport\nDove vedere: h
+ ttps://www.raiplay.it/dirette/raisport\nDurata indicativa: 2 ore.
+URL:https://www.raiplay.it/dirette/raisport
+CATEGORIES:SPORT,PALLAVOLO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Pallavolo: Macerata – San Giovanni in Marignano
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:civitanova-verona-superlega-20261226@matteogaito.github.io
+DTSTAMP:20261223T065634Z
+DTSTART:20261226T173000Z
+DURATION:PT2H
+SUMMARY:Pallavolo: Civitanova – Verona
+DESCRIPTION:SuperLega maschile\nDiretta gratuita: Rai Sport\nDove vedere: h
+ ttps://www.raiplay.it/dirette/raisport\nDurata indicativa: 2 ore.
+URL:https://www.raiplay.it/dirette/raisport
+CATEGORIES:SPORT,PALLAVOLO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Pallavolo: Civitanova – Verona
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bergamo-busto-arsizio-a1f-20261226@matteogaito.github.io
+DTSTAMP:20261223T065634Z
+DTSTART:20261226T190000Z
+DURATION:PT2H
+SUMMARY:Pallavolo: Bergamo – Busto Arsizio
+DESCRIPTION:Serie A1 femminile\nDiretta gratuita: YouTube Lega Volley Femmi
+ nile\nDove vedere: https://www.youtube.com/@legavolleyfemminile\nDurata in
+ dicativa: 2 ore.
+URL:https://www.youtube.com/@legavolleyfemminile
+CATEGORIES:SPORT,PALLAVOLO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Pallavolo: Bergamo – Busto Arsizio
 END:VALARM
 END:VEVENT
 END:VCALENDAR
