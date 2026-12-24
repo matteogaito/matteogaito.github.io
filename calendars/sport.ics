@@ -8,26 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:chieri-novara-coppa-20261223@matteogaito.github.io
-DTSTAMP:20261223T065634Z
-DTSTART:20261223T190000Z
-DURATION:PT2H
-SUMMARY:Pallavolo: Chieri – Novara
-DESCRIPTION:Coppa Italia femminile - quarti\nDiretta gratuita: YouTube Lega
-  Volley Femminile\nDove vedere: https://www.youtube.com/@legavolleyfemmini
- le\nDurata indicativa: 2 ore.
-URL:https://www.youtube.com/@legavolleyfemminile
-CATEGORIES:SPORT,PALLAVOLO
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Pallavolo: Chieri – Novara
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:macerata-san-giovanni-a1f-20261226@matteogaito.github.io
 DTSTAMP:20261223T065634Z
 DTSTART:20261226T150000Z
@@ -83,6 +63,84 @@ BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Pallavolo: Bergamo – Busto Arsizio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:firenze-scandicci-a1f-20261227@matteogaito.github.io
+DTSTAMP:20261224T065641Z
+DTSTART:20261227T143000Z
+DURATION:PT2H
+SUMMARY:Pallavolo: Firenze – Scandicci
+DESCRIPTION:Serie A1 femminile\nDiretta gratuita: Rai Sport\nDove vedere: h
+ ttps://www.raiplay.it/dirette/raisport\nDurata indicativa: 2 ore.
+URL:https://www.raiplay.it/dirette/raisport
+CATEGORIES:SPORT,PALLAVOLO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Pallavolo: Firenze – Scandicci
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vallefoglia-brescia-a1f-20261227@matteogaito.github.io
+DTSTAMP:20261224T065641Z
+DTSTART:20261227T160000Z
+DURATION:PT2H
+SUMMARY:Pallavolo: Vallefoglia – Brescia
+DESCRIPTION:Serie A1 femminile\nDiretta gratuita: YouTube Lega Volley Femmi
+ nile\nDove vedere: https://www.youtube.com/@legavolleyfemminile\nDurata in
+ dicativa: 2 ore.
+URL:https://www.youtube.com/@legavolleyfemminile
+CATEGORIES:SPORT,PALLAVOLO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Pallavolo: Vallefoglia – Brescia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chieri-cuneo-a1f-20261227@matteogaito.github.io
+DTSTAMP:20261224T065641Z
+DTSTART:20261227T170000Z
+DURATION:PT2H
+SUMMARY:Pallavolo: Chieri – Cuneo
+DESCRIPTION:Serie A1 femminile\nDiretta gratuita: YouTube Lega Volley Femmi
+ nile\nDove vedere: https://www.youtube.com/@legavolleyfemminile\nDurata in
+ dicativa: 2 ore.
+URL:https://www.youtube.com/@legavolleyfemminile
+CATEGORIES:SPORT,PALLAVOLO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Pallavolo: Chieri – Cuneo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:milano-monza-superlega-20261227@matteogaito.github.io
+DTSTAMP:20261224T065641Z
+DTSTART:20261227T170000Z
+DURATION:PT2H
+SUMMARY:Pallavolo: Milano – Monza
+DESCRIPTION:SuperLega maschile\nDiretta gratuita: Rai Sport\nDove vedere: h
+ ttps://www.raiplay.it/dirette/raisport\nDurata indicativa: 2 ore.
+URL:https://www.raiplay.it/dirette/raisport
+CATEGORIES:SPORT,PALLAVOLO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Pallavolo: Milano – Monza
 END:VALARM
 END:VEVENT
 END:VCALENDAR
