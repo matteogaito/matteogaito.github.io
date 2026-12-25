@@ -86,22 +86,42 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vallefoglia-brescia-a1f-20261227@matteogaito.github.io
-DTSTAMP:20261224T065641Z
+DTSTAMP:20261225T070052Z
 DTSTART:20261227T160000Z
 DURATION:PT2H
 SUMMARY:Pallavolo: Vallefoglia – Brescia
 DESCRIPTION:Serie A1 femminile\nDiretta gratuita: YouTube Lega Volley Femmi
- nile\nDove vedere: https://www.youtube.com/@legavolleyfemminile\nDurata in
- dicativa: 2 ore.
-URL:https://www.youtube.com/@legavolleyfemminile
+ nile\nDove vedere: https://www.youtube.com/watch?v=3YPM8SOGRtk\nDurata ind
+ icativa: 2 ore.
+URL:https://www.youtube.com/watch?v=3YPM8SOGRtk
 CATEGORIES:SPORT,PALLAVOLO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:1
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Pallavolo: Vallefoglia – Brescia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:six-kings-2026-qf1@matteogaito.github.io
+DTSTAMP:20261225T070052Z
+DTSTART:20261227T163000Z
+DURATION:PT2H
+SUMMARY:Tennis: Musetti – Medvedev
+DESCRIPTION:Six Kings Slam - Quarti di finale\nNetflix incluso nell'abbonam
+ ento senza supplemento.\nDove vedere: https://www.netflix.com/it/title/821
+ 46358\nDurata indicativa: 2 ore.
+URL:https://www.netflix.com/it/title/82146358
+CATEGORIES:SPORT,TENNIS
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SEQUENCE:0
 BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
-DESCRIPTION:Pallavolo: Vallefoglia – Brescia
+DESCRIPTION:Tennis: Musetti – Medvedev
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -141,6 +161,66 @@ BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Pallavolo: Milano – Monza
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:six-kings-2026-qf2@matteogaito.github.io
+DTSTAMP:20261225T070052Z
+DTSTART:20261227T180000Z
+DURATION:PT2H
+SUMMARY:Tennis: Zverev – Ruud
+DESCRIPTION:Six Kings Slam - Quarti di finale\nNetflix incluso nell'abbonam
+ ento senza supplemento.\nDove vedere: https://www.netflix.com/it/title/821
+ 46358\nDurata indicativa: 2 ore.\nInizio non prima delle 19:00 italiane.
+URL:https://www.netflix.com/it/title/82146358
+CATEGORIES:SPORT,TENNIS
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Tennis: Zverev – Ruud
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:six-kings-2026-sf1@matteogaito.github.io
+DTSTAMP:20261225T070052Z
+DTSTART:20261228T163000Z
+DURATION:PT2H
+SUMMARY:Tennis: Alcaraz – Vincente Musetti/Medvedev
+DESCRIPTION:Six Kings Slam - Semifinale\nNetflix incluso nell'abbonamento s
+ enza supplemento.\nDove vedere: https://www.netflix.com/it/title/82146358\
+ nDurata indicativa: 2 ore.
+URL:https://www.netflix.com/it/title/82146358
+CATEGORIES:SPORT,TENNIS
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Tennis: Alcaraz – Vincente Musetti/Medvedev
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:six-kings-2026-sf2@matteogaito.github.io
+DTSTAMP:20261225T070052Z
+DTSTART:20261228T180000Z
+DURATION:PT2H
+SUMMARY:Tennis: Djokovic – Vincente Zverev/Ruud
+DESCRIPTION:Six Kings Slam - Semifinale\nNetflix incluso nell'abbonamento s
+ enza supplemento.\nDove vedere: https://www.netflix.com/it/title/82146358\
+ nDurata indicativa: 2 ore.\nInizio non prima delle 19:00 italiane.
+URL:https://www.netflix.com/it/title/82146358
+CATEGORIES:SPORT,TENNIS
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Tennis: Djokovic – Vincente Zverev/Ruud
 END:VALARM
 END:VEVENT
 END:VCALENDAR
