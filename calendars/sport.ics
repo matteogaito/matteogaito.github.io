@@ -8,64 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:macerata-san-giovanni-a1f-20261226@matteogaito.github.io
-DTSTAMP:20261223T065634Z
-DTSTART:20261226T150000Z
-DURATION:PT2H
-SUMMARY:Pallavolo: Macerata – San Giovanni in Marignano
-DESCRIPTION:Serie A1 femminile\nDiretta gratuita: Rai Sport\nDove vedere: h
- ttps://www.raiplay.it/dirette/raisport\nDurata indicativa: 2 ore.
-URL:https://www.raiplay.it/dirette/raisport
-CATEGORIES:SPORT,PALLAVOLO
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Pallavolo: Macerata – San Giovanni in Marignano
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:civitanova-verona-superlega-20261226@matteogaito.github.io
-DTSTAMP:20261223T065634Z
-DTSTART:20261226T173000Z
-DURATION:PT2H
-SUMMARY:Pallavolo: Civitanova – Verona
-DESCRIPTION:SuperLega maschile\nDiretta gratuita: Rai Sport\nDove vedere: h
- ttps://www.raiplay.it/dirette/raisport\nDurata indicativa: 2 ore.
-URL:https://www.raiplay.it/dirette/raisport
-CATEGORIES:SPORT,PALLAVOLO
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Pallavolo: Civitanova – Verona
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:bergamo-busto-arsizio-a1f-20261226@matteogaito.github.io
-DTSTAMP:20261223T065634Z
-DTSTART:20261226T190000Z
-DURATION:PT2H
-SUMMARY:Pallavolo: Bergamo – Busto Arsizio
-DESCRIPTION:Serie A1 femminile\nDiretta gratuita: YouTube Lega Volley Femmi
- nile\nDove vedere: https://www.youtube.com/@legavolleyfemminile\nDurata in
- dicativa: 2 ore.
-URL:https://www.youtube.com/@legavolleyfemminile
-CATEGORIES:SPORT,PALLAVOLO
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Pallavolo: Bergamo – Busto Arsizio
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:firenze-scandicci-a1f-20261227@matteogaito.github.io
 DTSTAMP:20261224T065641Z
 DTSTART:20261227T143000Z
@@ -221,6 +163,90 @@ BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Tennis: Djokovic – Vincente Zverev/Ruud
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:piacenza-modena-coppa-20261229@matteogaito.github.io
+DTSTAMP:20261227T065837Z
+DTSTART:20261229T194500Z
+DURATION:PT2H
+SUMMARY:Pallavolo: Piacenza – Modena
+DESCRIPTION:Coppa Italia maschile - Quarti di finale\nDiretta gratuita: Rai
+  Sport\nDove vedere: https://www.raiplay.it/dirette/raisport\nDurata indic
+ ativa: 2 ore.
+URL:https://www.raiplay.it/dirette/raisport
+CATEGORIES:SPORT,PALLAVOLO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Pallavolo: Piacenza – Modena
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:six-kings-2026-third@matteogaito.github.io
+DTSTAMP:20261227T065837Z
+DTSTART:20261230T163000Z
+DURATION:PT2H
+SUMMARY:Tennis: Six Kings Slam – Finale terzo posto
+DESCRIPTION:Six Kings Slam - Finale terzo posto\nNetflix incluso nell'abbon
+ amento\nPartecipanti da definire.\nDove vedere: https://www.netflix.com/tu
+ dum/articles/six-kings-slam-tennis-riyadh-season-2026\nDurata indicativa: 
+ 2 ore.
+URL:https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-sea
+ son-2026
+CATEGORIES:SPORT,TENNIS
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Tennis: Six Kings Slam – Finale terzo posto
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:six-kings-2026-final@matteogaito.github.io
+DTSTAMP:20261227T065837Z
+DTSTART:20261230T180000Z
+DURATION:PT2H
+SUMMARY:Tennis: Six Kings Slam – Finale
+DESCRIPTION:Six Kings Slam - Finale\nNetflix incluso nell'abbonamento\nPart
+ ecipanti da definire. Inizio non prima delle 19:00.\nDove vedere: https://
+ www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026\nD
+ urata indicativa: 2 ore.
+URL:https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-sea
+ son-2026
+CATEGORIES:SPORT,TENNIS
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Tennis: Six Kings Slam – Finale
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trentino-verona-coppa-20261230@matteogaito.github.io
+DTSTAMP:20261227T065837Z
+DTSTART:20261230T193000Z
+DURATION:PT2H
+SUMMARY:Pallavolo: Trentino – Verona
+DESCRIPTION:Coppa Italia maschile - Quarti di finale\nDiretta gratuita: Rai
+  Sport\nDove vedere: https://www.raiplay.it/dirette/raisport\nDurata indic
+ ativa: 2 ore.
+URL:https://www.raiplay.it/dirette/raisport
+CATEGORIES:SPORT,PALLAVOLO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Pallavolo: Trentino – Verona
 END:VALARM
 END:VEVENT
 END:VCALENDAR
