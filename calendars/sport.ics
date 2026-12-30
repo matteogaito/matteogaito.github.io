@@ -8,26 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:piacenza-modena-coppa-20261229@matteogaito.github.io
-DTSTAMP:20261227T065837Z
-DTSTART:20261229T194500Z
-DURATION:PT2H
-SUMMARY:Pallavolo: Piacenza – Modena
-DESCRIPTION:Coppa Italia maschile - Quarti di finale\nDiretta gratuita: Rai
-  Sport\nDove vedere: https://www.raiplay.it/dirette/raisport\nDurata indic
- ativa: 2 ore.
-URL:https://www.raiplay.it/dirette/raisport
-CATEGORIES:SPORT,PALLAVOLO
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Pallavolo: Piacenza – Modena
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:six-kings-2026-third@matteogaito.github.io
 DTSTAMP:20261229T065847Z
 DTSTART:20261230T163000Z
@@ -88,6 +68,26 @@ BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Pallavolo: Trentino – Verona
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:united-cup-2027-italia-danimarca@matteogaito.github.io
+DTSTAMP:20261230T070446Z
+DTSTART:20270102T020000Z
+DURATION:PT2H
+SUMMARY:Tennis: Italia – Danimarca
+DESCRIPTION:United Cup - Girone C. Cocciaretto-Tauson e Cobolli-Rune a segu
+ ire.\nDiretta gratuita: SuperTennis.\nDove vedere: https://www.supertennis
+ .tv/\nDurata indicativa: 2 ore (sessione potenzialmente piu lunga).
+URL:https://www.supertennis.tv/
+CATEGORIES:SPORT,TENNIS
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Tennis: Italia – Danimarca
 END:VALARM
 END:VEVENT
 END:VCALENDAR
