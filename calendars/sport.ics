@@ -8,69 +8,6 @@ X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:six-kings-2026-third@matteogaito.github.io
-DTSTAMP:20261229T065847Z
-DTSTART:20261230T163000Z
-DURATION:PT2H
-SUMMARY:Tennis: Alcaraz – Zverev
-DESCRIPTION:Six Kings Slam - Finale terzo posto\nNetflix incluso nell'abbon
- amento senza supplemento.\nDove vedere: https://www.netflix.com/tudum/arti
- cles/six-kings-slam-tennis-riyadh-season-2026\nDurata indicativa: 2 ore.
-URL:https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-sea
- son-2026
-CATEGORIES:SPORT,TENNIS
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:1
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Tennis: Alcaraz – Zverev
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:six-kings-2026-final@matteogaito.github.io
-DTSTAMP:20261229T065847Z
-DTSTART:20261230T180000Z
-DURATION:PT2H
-SUMMARY:Tennis: Musetti – Djokovic
-DESCRIPTION:Six Kings Slam - Finale\nNetflix incluso nell'abbonamento senza
-  supplemento.\nDove vedere: https://www.netflix.com/tudum/articles/six-kin
- gs-slam-tennis-riyadh-season-2026\nDurata indicativa: 2 ore.\nInizio non p
- rima delle 19:00 italiane.
-URL:https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-sea
- son-2026
-CATEGORIES:SPORT,TENNIS
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:1
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Tennis: Musetti – Djokovic
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:trentino-verona-coppa-20261230@matteogaito.github.io
-DTSTAMP:20261227T065837Z
-DTSTART:20261230T193000Z
-DURATION:PT2H
-SUMMARY:Pallavolo: Trentino – Verona
-DESCRIPTION:Coppa Italia maschile - Quarti di finale\nDiretta gratuita: Rai
-  Sport\nDove vedere: https://www.raiplay.it/dirette/raisport\nDurata indic
- ativa: 2 ore.
-URL:https://www.raiplay.it/dirette/raisport
-CATEGORIES:SPORT,PALLAVOLO
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:Pallavolo: Trentino – Verona
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:united-cup-2027-italia-danimarca@matteogaito.github.io
 DTSTAMP:20261230T070446Z
 DTSTART:20270102T020000Z
@@ -88,6 +25,47 @@ BEGIN:VALARM
 TRIGGER:-PT15M
 ACTION:DISPLAY
 DESCRIPTION:Tennis: Italia – Danimarca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:united-cup-2027-italia-canada@matteogaito.github.io
+DTSTAMP:20270101T070439Z
+DTSTART:20270103T090000Z
+DURATION:PT2H
+SUMMARY:Tennis: Italia – Canada
+DESCRIPTION:United Cup - Girone C. Cocciaretto-Mboko e Cobolli-Auger-Aliass
+ ime a seguire. Inizio non prima delle 10 italiane. Sessione potenzialmente
+  piu lunga. Diretta gratuita: SuperTennis.\nDove vedere: https://www.super
+ tennis.tv/\nDurata indicativa: 2 ore.
+URL:https://www.supertennis.tv/
+CATEGORIES:SPORT,TENNIS
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Tennis: Italia – Canada
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:superlega-20270103-trentino-verona@matteogaito.github.io
+DTSTAMP:20270101T070439Z
+DTSTART:20270103T173000Z
+DURATION:PT2H
+SUMMARY:Pallavolo: Trentino – Verona
+DESCRIPTION:SuperLega maschile - 13a giornata. Diretta gratuita: Rai Sport.
+ \nDove vedere: https://www.raiplay.it/dirette/raisport\nDurata indicativa:
+  2 ore.
+URL:https://www.raiplay.it/dirette/raisport
+CATEGORIES:SPORT,PALLAVOLO
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Pallavolo: Trentino – Verona
 END:VALARM
 END:VEVENT
 END:VCALENDAR
